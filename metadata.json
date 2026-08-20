@@ -1,0 +1,6 @@
+{
+  "name": "JK Locações - Brinquedos Infantis Manaus",
+  "description": "Landing page oficial da JK Locações de Brinquedos Infantis em Manaus AM. Pula-pula, piscina de bolinha, infláveis, futebol de sabão e monitores dedicados. Diversão garantida com segurança e qualidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
