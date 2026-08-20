@@ -34,7 +34,14 @@ const FILENAME_MAP: Record<string, { webp: string; png: string; remote: string; 
   'inflavel-2': {
     webp: '/images/inflavel-2.webp',
     png: '/images/inflavel-2.png',
-    remote: 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png'
+    remote: 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png',
+    blur: 'data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBQCdASoUABkAPzmSv1mvKaajqAgB4CcJbACsOUDgIAaItrOmTu3tezdQ+n3ijXBLIAD+jPD1kdV7Ftl4uUNo+bA2u/kPPYLK2xjnr17nwkifNAVE4e7ZeHUOXQTWtte37fRwztc1GPSPf7NaUbkljHaMePEzlfzsVRekIFlLQYOC30R2fG1+/0F8fyLq8Ihkkkmv9Xpql9qc3gLkVzCFkGlQ8td0yCfnmb6WT6aZTiuFqcRYjXqVAyQG5/k695tooY+eC8QlTJOBu8AAAA=='
+  },
+  'tYch6MzV': {
+    webp: '/images/inflavel-2.webp',
+    png: '/images/inflavel-2.png',
+    remote: 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png',
+    blur: 'data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBQCdASoUABkAPzmSv1mvKaajqAgB4CcJbACsOUDgIAaItrOmTu3tezdQ+n3ijXBLIAD+jPD1kdV7Ftl4uUNo+bA2u/kPPYLK2xjnr17nwkifNAVE4e7ZeHUOXQTWtte37fRwztc1GPSPf7NaUbkljHaMePEzlfzsVRekIFlLQYOC30R2fG1+/0F8fyLq8Ihkkkmv9Xpql9qc3gLkVzCFkGlQ8td0yCfnmb6WT6aZTiuFqcRYjXqVAyQG5/k695tooY+eC8QlTJOBu8AAAA=='
   },
   'edpaco-kids-1': {
     webp: '/images/edpaco-kids-1.webp',

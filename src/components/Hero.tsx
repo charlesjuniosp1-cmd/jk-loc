@@ -52,9 +52,9 @@ export const Hero: React.FC = () => {
                 <div className="relative rounded-3xl bg-white p-2.5 shadow-xl border border-amber-100 overflow-hidden">
                   <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full rounded-2xl overflow-hidden bg-amber-50">
                     <ImageWithFallback
-                      src="/images/fut-sabao-2.webp"
-                      alt="Futebol de Sabão Inflável JK Locações em Manaus"
-                      fallbackTitle="Futebol de Sabão - JK Locações"
+                      src="https://postimg.cc/tYch6MzV"
+                      alt="Castelo e Tobogã Inflável Divertido JK Locações em Manaus"
+                      fallbackTitle="Castelo e Tobogã Inflável - JK Locações"
                       priority={true}
                       className="w-full h-full object-cover"
                     />
@@ -136,9 +136,9 @@ export const Hero: React.FC = () => {
               <div className="relative rounded-3xl bg-white p-3 shadow-2xl border border-amber-100 overflow-hidden">
                 <div className="relative h-[340px] sm:h-[420px] rounded-2xl overflow-hidden group">
                   <ImageWithFallback
-                    src="/images/fut-sabao-2.webp"
-                    alt="Futebol de Sabão Inflável JK Locações em Manaus"
-                    fallbackTitle="Futebol de Sabão - JK Locações"
+                    src="https://postimg.cc/tYch6MzV"
+                    alt="Castelo e Tobogã Inflável Divertido JK Locações em Manaus"
+                    fallbackTitle="Castelo e Tobogã Inflável - JK Locações"
                     priority={true}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
