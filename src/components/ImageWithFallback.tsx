@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { PartyPopper } from 'lucide-react';
-import { loadedImageUrls } from '../utils/imagePreloader';
 
 interface ImageWithFallbackProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   src: string;
@@ -21,31 +20,22 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
   const [currentSrcIndex, setCurrentSrcIndex] = useState(0);
   const [hasError, setHasError] = useState(false);
 
-  // Extract Imgur or Postimages ID if applicable
-  const extractImgurId = (url: string): string | null => {
-    if (!url) return null;
-    const match = url.match(/imgur\.com\/(?:a\/|gallery\/)?([a-zA-Z0-9]+)/);
-    return match ? match[1] : null;
-  };
-
-  const imgurId = extractImgurId(src);
-
-  // Map filename or postimg url to local optimized webp and png assets
+  // Map filename or postimg url to local optimized webp and png assets + remote CDN fallback
   const FILENAME_MAP: Record<string, { webp: string; png: string; remote: string }> = {
     'fut-sabao-2': {
       webp: '/images/fut-sabao-2.webp',
       png: '/images/fut-sabao-2.png',
       remote: 'https://i.postimg.cc/YqwdxLp2/fut-sabao-2.png'
     },
-    'pula-pula': {
-      webp: '/images/pula-pula.webp',
-      png: '/images/pula-pula.png',
-      remote: 'https://i.postimg.cc/xjmsH3V7/pula-pula.png'
-    },
     'pula-pula-jasmine': {
       webp: '/images/pula-pula-jasmine.webp',
       png: '/images/pula-pula-jasmine.png',
       remote: 'https://i.postimg.cc/rFLf9RqJ/pula-pula-jasmine.png'
+    },
+    'pula-pula': {
+      webp: '/images/pula-pula.webp',
+      png: '/images/pula-pula.png',
+      remote: 'https://i.postimg.cc/xjmsH3V7/pula-pula.png'
     },
     'balao-inflavel-3': {
       webp: '/images/balao-inflavel-3.webp',
@@ -101,39 +91,23 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
   }, [src]);
 
   const currentSrc = sources[currentSrcIndex] || src;
-  const isAlreadyLoaded = loadedImageUrls.has(currentSrc);
-  const [isLoaded, setIsLoaded] = useState(isAlreadyLoaded || priority);
 
-  // Sync state if src changes
+  // Reset state if src changes
   useEffect(() => {
     setCurrentSrcIndex(0);
     setHasError(false);
-    if (loadedImageUrls.has(currentSrc) || priority) {
-      setIsLoaded(true);
-    }
-  }, [src, currentSrc, priority]);
+  }, [src]);
 
   const handleError = () => {
     if (currentSrcIndex < sources.length - 1) {
       setCurrentSrcIndex(prev => prev + 1);
     } else {
       setHasError(true);
-      setIsLoaded(true);
     }
-  };
-
-  const handleLoad = () => {
-    loadedImageUrls.add(currentSrc);
-    setIsLoaded(true);
   };
 
   return (
     <div className={`relative overflow-hidden bg-slate-100 ${className}`}>
-      {/* Lightweight skeleton shimmer when loading */}
-      {!isLoaded && !hasError && (
-        <div className="absolute inset-0 bg-gradient-to-r from-amber-100/50 via-rose-50/70 to-amber-100/50 animate-pulse" />
-      )}
-
       {!hasError ? (
         <img
           src={currentSrc}
@@ -142,11 +116,8 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
           {...(priority ? { fetchPriority: 'high' } : {})}
-          onLoad={handleLoad}
           onError={handleError}
-          className={`w-full h-full object-cover transition-opacity duration-300 ${
-            isLoaded ? 'opacity-100' : 'opacity-0'
-          } ${props.className || ''}`}
+          className={`w-full h-full object-cover ${props.className || ''}`}
           {...props}
         />
       ) : (
