@@ -30,41 +30,75 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
 
   const imgurId = extractImgurId(src);
 
-  // Postimages map dictionary for instant direct resolution
-  const POSTIMG_DIRECT_MAP: Record<string, string> = {
-    'y3JM8GPh': 'https://i.postimg.cc/rsgMQXRH/balao-inflavel-3.png',
-    'PPJWPj1n': 'https://i.postimg.cc/ncY0SVzr/edpaco-kids-1.png',
-    'GHtFHCvt': 'https://i.postimg.cc/TYqCN2wV/espaco-kids-2.png',
-    'kBHxSpyB': 'https://i.postimg.cc/vZYXJRgL/espaco-kids-3.png',
-    '5jn540YD': 'https://i.postimg.cc/YqwdxLp2/fut-sabao-2.png',
-    'tYch6MzV': 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png',
-    'zVQnhckj': 'https://i.postimg.cc/2SkTspbP/jk-01.png',
-    'w305qvyN': 'https://i.postimg.cc/c4NFctdF/proprietarios.png',
-    '3WKCQpRC': 'https://i.postimg.cc/xjmsH3V7/pula-pula.png',
-    'hhp8Djzz': 'https://i.postimg.cc/rFLf9RqJ/pula-pula-jasmine.png',
+  // Map filename or postimg url to local optimized webp and png assets
+  const FILENAME_MAP: Record<string, { webp: string; png: string; remote: string }> = {
+    'fut-sabao-2': {
+      webp: '/images/fut-sabao-2.webp',
+      png: '/images/fut-sabao-2.png',
+      remote: 'https://i.postimg.cc/YqwdxLp2/fut-sabao-2.png'
+    },
+    'pula-pula': {
+      webp: '/images/pula-pula.webp',
+      png: '/images/pula-pula.png',
+      remote: 'https://i.postimg.cc/xjmsH3V7/pula-pula.png'
+    },
+    'pula-pula-jasmine': {
+      webp: '/images/pula-pula-jasmine.webp',
+      png: '/images/pula-pula-jasmine.png',
+      remote: 'https://i.postimg.cc/rFLf9RqJ/pula-pula-jasmine.png'
+    },
+    'balao-inflavel-3': {
+      webp: '/images/balao-inflavel-3.webp',
+      png: '/images/balao-inflavel-3.png',
+      remote: 'https://i.postimg.cc/rsgMQXRH/balao-inflavel-3.png'
+    },
+    'inflavel-2': {
+      webp: '/images/inflavel-2.webp',
+      png: '/images/inflavel-2.png',
+      remote: 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png'
+    },
+    'edpaco-kids-1': {
+      webp: '/images/edpaco-kids-1.webp',
+      png: '/images/edpaco-kids-1.png',
+      remote: 'https://i.postimg.cc/ncY0SVzr/edpaco-kids-1.png'
+    },
+    'espaco-kids-2': {
+      webp: '/images/espaco-kids-2.webp',
+      png: '/images/espaco-kids-2.png',
+      remote: 'https://i.postimg.cc/TYqCN2wV/espaco-kids-2.png'
+    },
+    'espaco-kids-3': {
+      webp: '/images/espaco-kids-3.webp',
+      png: '/images/espaco-kids-3.png',
+      remote: 'https://i.postimg.cc/vZYXJRgL/espaco-kids-3.png'
+    },
+    'jk-01': {
+      webp: '/images/jk-01.webp',
+      png: '/images/jk-01.png',
+      remote: 'https://i.postimg.cc/2SkTspbP/jk-01.png'
+    },
+    'proprietarios': {
+      webp: '/images/proprietarios.webp',
+      png: '/images/proprietarios.png',
+      remote: 'https://i.postimg.cc/c4NFctdF/proprietarios.png'
+    }
   };
 
   // Generate fallback sources list
   const sources: string[] = React.useMemo(() => {
-    for (const [code, directUrl] of Object.entries(POSTIMG_DIRECT_MAP)) {
-      if (src.includes(code)) {
-        return [directUrl, src];
+    for (const [key, mapping] of Object.entries(FILENAME_MAP)) {
+      if (src.includes(key)) {
+        return [mapping.webp, mapping.png, mapping.remote];
       }
     }
 
-    if (src.includes('i.postimg.cc')) {
-      return [src];
-    }
-
-    if (imgurId) {
-      return [
-        `https://i.imgur.com/${imgurId}.jpg`,
-        `https://i.imgur.com/${imgurId}.png`,
-      ];
+    if (src.startsWith('/images/')) {
+      const pngFallback = src.replace(/\.webp$/, '.png');
+      return [src, pngFallback];
     }
 
     return [src];
-  }, [src, imgurId]);
+  }, [src]);
 
   const currentSrc = sources[currentSrcIndex] || src;
   const isAlreadyLoaded = loadedImageUrls.has(currentSrc);

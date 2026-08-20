@@ -23,7 +23,7 @@ export const AboutSection: React.FC = () => {
 
               <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-amber-100 bg-amber-50 relative group">
                 <ImageWithFallback
-                  src="https://i.postimg.cc/c4NFctdF/proprietarios.png"
+                  src="/images/proprietarios.webp"
                   alt="Proprietários da JK Locações de Brinquedos em Manaus"
                   fallbackTitle="Proprietários JK Locações"
                   className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-500"

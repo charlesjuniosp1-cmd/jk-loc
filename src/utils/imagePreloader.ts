@@ -2,13 +2,16 @@
 // Warms up browser HTTP and memory cache for all key assets instantly
 
 const ALL_ASSET_URLS = [
-  'https://i.postimg.cc/YqwdxLp2/fut-sabao-2.png',
-  'https://i.postimg.cc/xjmsH3V7/pula-pula.png',
-  'https://i.postimg.cc/ncY0SVzr/edpaco-kids-1.png',
-  'https://i.postimg.cc/TYqCN2wV/espaco-kids-2.png',
-  'https://i.postimg.cc/mgLVvxzV/inflavel-2.png',
-  'https://i.postimg.cc/2SkTspbP/jk-01.png',
-  'https://i.postimg.cc/c4NFctdF/proprietarios.png'
+  '/images/fut-sabao-2.webp',
+  '/images/pula-pula.webp',
+  '/images/edpaco-kids-1.webp',
+  '/images/espaco-kids-2.webp',
+  '/images/inflavel-2.webp',
+  '/images/jk-01.webp',
+  '/images/proprietarios.webp',
+  '/images/balao-inflavel-3.webp',
+  '/images/pula-pula-jasmine.webp',
+  '/images/espaco-kids-3.webp',
 ];
 
 export const loadedImageUrls = new Set<string>();

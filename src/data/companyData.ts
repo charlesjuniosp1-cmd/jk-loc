@@ -30,7 +30,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'balao-inflavel-3',
     title: 'Balão Inflável Temático JK',
     category: 'inflaveis',
-    imageUrl: 'https://i.postimg.cc/rsgMQXRH/balao-inflavel-3.png',
+    imageUrl: '/images/balao-inflavel-3.webp',
     alt: 'Balão inflável temático JK Locações de Brinquedos em Manaus',
     description: 'Atração inflável com cores vivas e alta segurança para animar sua festa infantil.'
   },
@@ -38,7 +38,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'pula-pula',
     title: 'Cama Elástica / Pula-Pula com Proteção',
     category: 'pula-pula',
-    imageUrl: 'https://i.postimg.cc/xjmsH3V7/pula-pula.png',
+    imageUrl: '/images/pula-pula.webp',
     alt: 'Pula-pula cama elástica com rede de proteção JK Locações',
     description: 'Pula-pula resistente com rede de segurança total e protetor de molas acolchoado.'
   },
@@ -46,7 +46,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'pula-pula-jasmine',
     title: 'Cama Elástica Temática Jasmine',
     category: 'pula-pula',
-    imageUrl: 'https://i.postimg.cc/rFLf9RqJ/pula-pula-jasmine.png',
+    imageUrl: '/images/pula-pula-jasmine.webp',
     alt: 'Pula-pula temático Jasmine para festa infantil em Manaus',
     description: 'Versão temática especial decorada para aniversários infantis e festas temáticas.'
   },
@@ -54,7 +54,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'fut-sabao-2',
     title: 'Futebol de Sabão Inflável Gigante',
     category: 'futebol-sabao',
-    imageUrl: 'https://i.postimg.cc/YqwdxLp2/fut-sabao-2.png',
+    imageUrl: '/images/fut-sabao-2.webp',
     alt: 'Futebol de sabão inflável para eventos e festas em Manaus',
     description: 'A atração campeã de gargalhadas com sabão neutro e piso super seguro.'
   },
@@ -62,7 +62,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'inflavel-2',
     title: 'Castelo e Tobogã Inflável Divertido',
     category: 'inflaveis',
-    imageUrl: 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png',
+    imageUrl: '/images/inflavel-2.webp',
     alt: 'Brinquedo inflável colorido castelo e tobogã',
     description: 'Inflável de alta qualidade com cores vibrantes, costuras reforçadas e motor potente.'
   },
@@ -70,7 +70,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'edpaco-kids-1',
     title: 'Espaço Kids Recreativo & Piscina de Bolinhas',
     category: 'piscina',
-    imageUrl: 'https://i.postimg.cc/ncY0SVzr/edpaco-kids-1.png',
+    imageUrl: '/images/edpaco-kids-1.webp',
     alt: 'Espaço kids recreativo e piscina de bolinhas JK Locações',
     description: 'Área com bolinhas higienizadas e piso seguro para os pequenos brincarem.'
   },
@@ -78,7 +78,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'espaco-kids-2',
     title: 'Área Baby & Brinquedoteca Completa',
     category: 'festas',
-    imageUrl: 'https://i.postimg.cc/TYqCN2wV/espaco-kids-2.png',
+    imageUrl: '/images/espaco-kids-2.webp',
     alt: 'Área baby e recreação infantil completa para festas em Manaus',
     description: 'Ambiente aconchegante e seguro para bebês e crianças de primeira infância.'
   },
@@ -86,7 +86,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'espaco-kids-3',
     title: 'Espaço Kids com Atividades Lúdicas',
     category: 'festas',
-    imageUrl: 'https://i.postimg.cc/vZYXJRgL/espaco-kids-3.png',
+    imageUrl: '/images/espaco-kids-3.webp',
     alt: 'Espaço infantil lúdico para eventos e aniversários',
     description: 'Atividades recreativas e brinquedos interativos sob supervisão de monitores.'
   },
@@ -94,7 +94,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'jk-01',
     title: 'Super Combos de Festa JK Locações',
     category: 'festas',
-    imageUrl: 'https://i.postimg.cc/2SkTspbP/jk-01.png',
+    imageUrl: '/images/jk-01.webp',
     alt: 'Montagem de combos de brinquedos infantis JK Locações Manaus',
     description: 'Combos completos com frete, montagem pontual e atendimento dedicado.'
   },
@@ -102,7 +102,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     id: 'proprietarios',
     title: 'Proprietários & Equipe JK Locações',
     category: 'festas',
-    imageUrl: 'https://i.postimg.cc/c4NFctdF/proprietarios.png',
+    imageUrl: '/images/proprietarios.webp',
     alt: 'Proprietários e fundadores da JK Locações de Brinquedos em Manaus',
     description: 'Atendimento humanizado e compromisso com o sucesso do seu evento.'
   }
@@ -122,7 +122,7 @@ export const TOYS_CATALOG: ToyItem[] = [
       'Lona de salto de alta tenacidade',
       'Higienizado rigorosamente antes de cada evento'
     ],
-    imageUrl: 'https://i.postimg.cc/xjmsH3V7/pula-pula.png',
+    imageUrl: '/images/pula-pula.webp',
     tag: 'Mais Pedido ⭐',
     isPopular: true
   },
@@ -139,7 +139,7 @@ export const TOYS_CATALOG: ToyItem[] = [
       'Piso com tatame acolchoado',
       'Teto em lona colorida que protege do sol'
     ],
-    imageUrl: 'https://i.postimg.cc/ncY0SVzr/edpaco-kids-1.png',
+    imageUrl: '/images/edpaco-kids-1.webp',
     tag: 'Favorito dos Pequenos',
     isPopular: true
   },
@@ -156,7 +156,7 @@ export const TOYS_CATALOG: ToyItem[] = [
       'Cercado seguro com fácil visualização',
       'Ideal para aniversários de 1 a 3 aninhos'
     ],
-    imageUrl: 'https://i.postimg.cc/TYqCN2wV/espaco-kids-2.png',
+    imageUrl: '/images/espaco-kids-2.webp',
     tag: 'Área Baby 👶'
   },
   {
@@ -172,7 +172,7 @@ export const TOYS_CATALOG: ToyItem[] = [
       'Traves com redes reforçadas',
       'Acompanha monitor exclusivo para controle do jogo'
     ],
-    imageUrl: 'https://i.postimg.cc/YqwdxLp2/fut-sabao-2.png',
+    imageUrl: '/images/fut-sabao-2.webp',
     tag: 'Sucesso Total 🔥',
     isPopular: true
   },
@@ -189,7 +189,7 @@ export const TOYS_CATALOG: ToyItem[] = [
       'Lona KP1000 de altíssima durabilidade',
       'Motor soprador moderno, potente e seguro'
     ],
-    imageUrl: 'https://i.postimg.cc/mgLVvxzV/inflavel-2.png',
+    imageUrl: '/images/inflavel-2.webp',
     tag: 'Mega Atração'
   },
   {
@@ -205,7 +205,7 @@ export const TOYS_CATALOG: ToyItem[] = [
       'Frete e montagem pontual em toda Manaus',
       'Garantia de atendimento do início ao fim da festa'
     ],
-    imageUrl: 'https://i.postimg.cc/2SkTspbP/jk-01.png',
+    imageUrl: '/images/jk-01.webp',
     tag: 'Melhor Custo-Benefício 💎',
     isPopular: true
   }
