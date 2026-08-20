@@ -108,7 +108,7 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
       style={mapping?.blur ? { backgroundImage: `url(${mapping.blur})`, backgroundSize: 'cover', backgroundPosition: 'center' } : undefined}
     >
       {!hasError ? (
-        <picture className="w-full h-full block">
+        <picture className="w-full h-full block" style={{ width: '100%', height: '100%', display: 'block' }}>
           {!useRemoteFallback && (
             <>
               <source srcSet={primaryWebp} type="image/webp" />
@@ -124,6 +124,7 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({
             {...(priority ? { fetchPriority: 'high' } : {})}
             onError={handleError}
             className={`w-full h-full object-cover block ${props.className || ''}`}
+            style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
             {...props}
           />
         </picture>
