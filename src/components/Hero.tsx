@@ -50,7 +50,7 @@ export const Hero: React.FC = () => {
               <div className="relative mx-auto max-w-md">
                 <div className="absolute -inset-1.5 bg-gradient-to-r from-amber-400 via-rose-400 to-sky-400 rounded-3xl blur-sm opacity-50"></div>
                 <div className="relative rounded-3xl bg-white p-2.5 shadow-xl border border-amber-100 overflow-hidden">
-                  <div className="relative h-[250px] sm:h-[320px] rounded-2xl overflow-hidden">
+                  <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full rounded-2xl overflow-hidden bg-amber-50">
                     <ImageWithFallback
                       src="/images/fut-sabao-2.webp"
                       alt="Futebol de Sabão Inflável JK Locações em Manaus"
